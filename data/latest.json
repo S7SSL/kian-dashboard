@@ -1,50 +1,53 @@
 {
-  "updated": "2026-12-17T18:50:29.975970+00:00",
+  "updated": "2026-12-18T18:39:28.582042+00:00",
   "fearGreed": {
-    "score": 8,
+    "score": 10,
     "label": "Extreme Fear"
   },
   "futures": {
     "NQ": {
-      "price": 27604.75,
-      "change": 1355.75,
-      "changePct": 5.165,
-      "dayHigh": 27628.25,
-      "dayLow": 26500.5,
-      "prevClose": 26249.0,
+      "price": 28053.25,
+      "change": 667.5,
+      "changePct": 2.4374,
+      "dayHigh": 28092.75,
+      "dayLow": 27371.0,
+      "prevClose": 27385.75,
       "closes": [
         25987.25,
         25748.5,
         26249.0,
-        27604.75
+        27385.75,
+        28053.25
       ]
     },
     "ES": {
-      "price": 7245.25,
-      "change": 273.0,
-      "changePct": 3.9155,
-      "dayHigh": 7253.75,
-      "dayLow": 7029.25,
-      "prevClose": 6972.25,
+      "price": 7362.75,
+      "change": 166.5,
+      "changePct": 2.3137,
+      "dayHigh": 7383.75,
+      "dayLow": 7218.5,
+      "prevClose": 7196.25,
       "closes": [
         6991.75,
         6899.0,
         6972.25,
-        7245.25
+        7196.25,
+        7362.75
       ]
     },
     "RTY": {
-      "price": 2686.1,
-      "change": 79.1,
-      "changePct": 3.0341,
-      "dayHigh": 2688.9,
-      "dayLow": 2624.4,
-      "prevClose": 2607.0,
+      "price": 2710.2,
+      "change": 39.6,
+      "changePct": 1.4828,
+      "dayHigh": 2723.2,
+      "dayLow": 2677.8,
+      "prevClose": 2670.6,
       "closes": [
         2623.2,
         2588.6,
         2607.0,
-        2686.1
+        2670.6,
+        2710.2
       ]
     }
   }
