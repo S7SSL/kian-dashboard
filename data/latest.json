@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T19:47:32.147316+00:00",
+  "updated": "2026-12-25T19:34:37.674547+00:00",
   "fearGreed": {
-    "score": 13,
+    "score": 15,
     "label": "Extreme Fear"
   },
   "futures": {
@@ -23,7 +23,7 @@
       "price": 7494.25,
       "change": 52.75,
       "changePct": 0.7089,
-      "dayHigh": 7499.5,
+      "dayHigh": 7499.75,
       "dayLow": 7440.0,
       "prevClose": 7441.5,
       "closes": [
